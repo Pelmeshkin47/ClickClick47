@@ -1,4 +1,4 @@
 # ClickClick47
 just autoclicker on C# windows forms
 
-1. exe file 
+* exe file in ClickClick47/ClickClick47/ClickClick47/bin/Debug/net10.0-windows/
